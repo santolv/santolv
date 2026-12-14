@@ -14,7 +14,7 @@ Building useful digital experiences with care — from the first idea to the det
 
 <br />
 
-<img src="https://skillicons.dev/icons?i=rust,python,ts,html,css,linux,docker,git&theme=light" alt="Technologies" />
+<img src="https://skillicons.dev/icons?i=rust,html,css,python,git&theme=light" alt="Rust, HTML, CSS, Python and Git" />
 
 <br />
 <br />
