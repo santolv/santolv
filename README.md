@@ -1,26 +1,20 @@
 <div align="center">
 
 <br />
-<br />
 
-# s a n t o l v ™
+<p>
+  <sub>SOFTWARE&nbsp;&nbsp; / &nbsp;&nbsp;DESIGN&nbsp;&nbsp; / &nbsp;&nbsp;TECHNOLOGY</sub>
+</p>
 
-`S O F T W A R E   /   D E S I G N   /   T E C H N O L O G Y`
+# santolv<span style="color:#2d5bff">.</span>
 
-<br />
+**Less noise. More purpose.**
 
----
-
-<br />
-
-### Less noise. More purpose.
-
-Building digital experiences where simplicity meets engineering.
+Building useful digital experiences with care — from the first idea to the details that make them work.
 
 <br />
-<br />
 
-<img src="https://skillicons.dev/icons?i=rust,python,ts,html,css,linux,docker,git&theme=dark" alt="Technologies" />
+<img src="https://skillicons.dev/icons?i=rust,python,ts,html,css,linux,docker,git&theme=light" alt="Technologies" />
 
 <br />
 <br />
@@ -29,11 +23,12 @@ Building digital experiences where simplicity meets engineering.
 
 <br />
 
-<sub>DESIGNED WITH INTENTION · ENGINEERED FOR PERFORMANCE</sub>
+<sub>DESIGNED WITH INTENTION&nbsp;&nbsp; · &nbsp;&nbsp;BUILT TO BE USEFUL</sub>
 
 <br />
+<br />
 
-<sub>SPAIN &nbsp; / &nbsp; EST. 2026</sub>
+<sub>SPAIN&nbsp;&nbsp; / &nbsp;&nbsp;EST. 2026</sub>
 
 <br />
 <br />
